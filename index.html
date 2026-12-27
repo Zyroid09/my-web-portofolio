@@ -4,12 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href="assets/logos/duitin.svg" type="image/svg+xml" />
-    <title>
-      Naufal Abdala Syawali — Quality Assurance, Data Analyst & Data Annotator
-    </title>
+    <title>Naufal Abdala Syawali — IT Quality Assurance</title>
     <meta
       name="description"
-      content="Naufal Abdala Syawali (Nopal), lulusan Rekayasa Perangkat Lunak UPI (IPK 3,73). QA, Data Analyst, dan Data Annotator. Menguji Duitin: 16 area regresi di HP, 14 temuan tercatat, 75 unit test lulus."
+      content="Naufal Abdala Syawali (Nopal), lulusan Rekayasa Perangkat Lunak UPI (IPK 3,73), berfokus sebagai IT Quality Assurance. Menyusun 120 test case pada 3 industri dan menguji aplikasi Duitin di HP."
     />
     <meta name="author" content="Naufal Abdala Syawali" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -20,11 +18,11 @@
     <meta property="og:locale" content="id_ID" />
     <meta
       property="og:title"
-      content="Naufal Abdala Syawali — QA, Data Analyst & Data Annotator"
+      content="Naufal Abdala Syawali — IT Quality Assurance"
     />
     <meta
       property="og:description"
-      content="Lulusan RPL UPI. Menguji Duitin: 16 area regresi di HP, 14 temuan tercatat, 75 unit test lulus. Plus dashboard penjualan dan skripsi YOLOv11 (mAP 85,71%)."
+      content="Lulusan RPL UPI. Menyusun 120 test case pada 3 industri dan menguji Duitin: 16 area regresi di HP, 14 temuan tercatat, 75 unit test lulus."
     />
     <meta property="og:image" content="assets/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -38,11 +36,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Naufal Abdala Syawali — QA, Data Analyst & Data Annotator"
+      content="Naufal Abdala Syawali — IT Quality Assurance"
     />
     <meta
       name="twitter:description"
-      content="Lulusan RPL UPI. 16 area regresi, 14 temuan tercatat, 75 unit test lulus di Duitin."
+      content="Lulusan RPL UPI. Menyusun 120 test case pada 3 industri dan menguji aplikasi Duitin di HP."
     />
     <meta name="twitter:image" content="assets/og.png" />
     <!--email_off-->
@@ -52,8 +50,8 @@
         "@type": "Person",
         "name": "Naufal Abdala Syawali",
         "alternateName": ["Nopal", "Naufal Abdala"],
-        "jobTitle": "Quality Assurance & Data Analyst",
-        "description": "Lulusan S1 Rekayasa Perangkat Lunak Universitas Pendidikan Indonesia. Quality Assurance, Data Analyst, dan Data Annotator.",
+        "jobTitle": "IT Quality Assurance",
+        "description": "Lulusan S1 Rekayasa Perangkat Lunak Universitas Pendidikan Indonesia yang berfokus sebagai IT Quality Assurance.",
         "email": "mailto:naufalabdalasyawali354@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -2694,471 +2692,6 @@
         outline: 3px solid var(--yellow);
         outline-offset: 3px;
       }
-      /* ============ DASHBOARD HASIL TEST CASE ============ */
-      .qa-dash {
-        margin-top: 28px;
-        background: var(--card);
-        border: 1px solid var(--line);
-        border-radius: 28px;
-        padding: 26px;
-      }
-      .qd-head {
-        display: flex;
-        justify-content: space-between;
-        gap: 20px;
-        align-items: center;
-      }
-      .qd-head .tagline {
-        font-size: 12px;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--ink-soft);
-      }
-      .qd-head h3 {
-        font-size: var(--fs-h3);
-        letter-spacing: -0.02em;
-        margin: 4px 0 6px;
-      }
-      .qd-head p {
-        color: var(--ink-soft);
-        font-size: 15px;
-      }
-      .qd-ring {
-        position: relative;
-        width: 120px;
-        height: 120px;
-        flex: none;
-      }
-      .qd-ring svg {
-        width: 100%;
-        height: 100%;
-      }
-      .qd-ring circle {
-        fill: none;
-        stroke-width: 12;
-      }
-      .qd-ring .r-bg {
-        stroke: var(--bg);
-      }
-      .qd-ring .r-fix {
-        stroke: #e8704e;
-      }
-      .qd-ring .r-ok {
-        stroke: var(--accent);
-      }
-      .qd-ring div {
-        position: absolute;
-        inset: 0;
-        display: grid;
-        place-content: center;
-        text-align: center;
-      }
-      .qd-ring b {
-        font-size: 22px;
-        letter-spacing: -0.03em;
-      }
-      .qd-ring span {
-        font-size: 10.5px;
-        color: var(--ink-soft);
-        line-height: 1.25;
-      }
-
-      .qd-kpis {
-        display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        gap: 10px;
-        margin: 20px 0 18px;
-      }
-      .qd-kpis div {
-        background: var(--bg);
-        border-radius: 16px;
-        padding: 12px 14px;
-      }
-      .qd-kpis b {
-        display: block;
-        font-size: clamp(22px, 2.2vw, 28px);
-        letter-spacing: -0.03em;
-      }
-      .qd-kpis span {
-        font-size: 13px;
-        color: var(--ink-soft);
-        line-height: 1.35;
-        display: block;
-      }
-
-      .qd-toggle {
-        width: 100%;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 12px;
-        font: 700 15px var(--sans);
-        color: var(--ink);
-        background: var(--bg);
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        padding: 14px 18px;
-        cursor: pointer;
-        min-height: 48px;
-        transition: background 0.2s;
-      }
-      .qd-toggle:hover {
-        background: #e8ecf6;
-      }
-      .qd-toggle:focus-visible {
-        outline: 3px solid var(--yellow);
-        outline-offset: 2px;
-      }
-      .qd-toggle i {
-        font-style: normal;
-        transition: transform 0.25s;
-      }
-      .qd-toggle[aria-expanded="true"] i {
-        transform: rotate(180deg);
-      }
-      .qd-detail {
-        margin-top: 16px;
-        animation: qdIn 0.3s ease;
-      }
-      @keyframes qdIn {
-        from {
-          opacity: 0;
-          transform: translateY(-6px);
-        }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .qd-detail {
-          animation: none;
-        }
-      }
-      .qd-tabs {
-        display: flex;
-        gap: 6px;
-        border-bottom: 1px solid var(--line);
-        margin-bottom: 14px;
-        overflow-x: auto;
-        overflow-y: hidden;
-        scrollbar-width: none;
-      }
-      .qd-tabs button {
-        font: 600 15px var(--sans);
-        color: var(--ink-soft);
-        background: none;
-        border: 0;
-        padding: 10px 14px 12px;
-        border-bottom: 3px solid transparent;
-        margin-bottom: -1px;
-        cursor: pointer;
-        white-space: nowrap;
-        min-height: 44px;
-      }
-      .qd-tabs button[aria-selected="true"] {
-        color: var(--ink);
-        border-bottom-color: var(--accent);
-      }
-      .qd-tabs small,
-      .qd-filter small {
-        font-size: 12px;
-        font-weight: 700;
-        color: var(--ink-soft);
-        margin-left: 4px;
-      }
-      .qd-tabs button:focus-visible,
-      .qd-filter button:focus-visible,
-      .qd-row summary:focus-visible {
-        outline: 3px solid var(--yellow);
-        outline-offset: 2px;
-        border-radius: 8px;
-      }
-
-      .qd-filter {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 6px;
-        margin-bottom: 12px;
-      }
-      .qd-filter button {
-        font: 600 13px var(--sans);
-        color: var(--ink);
-        background: var(--card);
-        border: 1px solid var(--line);
-        border-radius: 999px;
-        padding: 8px 13px;
-        cursor: pointer;
-        min-height: 36px;
-      }
-      .qd-filter button.on {
-        background: var(--ink);
-        color: #fff;
-        border-color: var(--ink);
-      }
-      .qd-filter button.on small {
-        color: rgba(255, 255, 255, 0.7);
-      }
-
-      .qd-list {
-        display: grid;
-        gap: 6px;
-      }
-      .qd-row {
-        border: 1px solid var(--line);
-        border-radius: 14px;
-        background: var(--card);
-      }
-      .qd-row[open] {
-        border-color: #c7d7fe;
-        box-shadow: 0 6px 18px rgba(17, 24, 39, 0.06);
-      }
-      .qd-tags {
-        display: flex;
-        gap: 6px;
-        flex-wrap: wrap;
-        justify-content: flex-end;
-      }
-      .qd-row summary {
-        list-style: none;
-        display: grid;
-        grid-template-columns: 64px 1fr auto auto;
-        gap: 12px;
-        align-items: center;
-        padding: 11px 14px;
-        cursor: pointer;
-      }
-      .qd-row summary::-webkit-details-marker {
-        display: none;
-      }
-      .qd-row summary::after {
-        content: "▾";
-        color: var(--ink-soft);
-        transition: transform 0.2s;
-      }
-      .qd-row[open] summary::after {
-        transform: rotate(180deg);
-      }
-      .qd-id {
-        font:
-          700 12px ui-monospace,
-          "Cascadia Code",
-          Consolas,
-          monospace;
-        color: var(--ink-soft);
-      }
-      .qd-name b {
-        display: block;
-        font-size: 15px;
-      }
-      .qd-name span {
-        font-size: 13px;
-        color: var(--ink-soft);
-      }
-      .pill-s {
-        font-size: 12px;
-        font-weight: 700;
-        padding: 5px 10px;
-        border-radius: 999px;
-        white-space: nowrap;
-      }
-      .pill-s.ok {
-        background: #e7eeff;
-        color: #1e3a8a;
-      }
-      .pill-s.fix {
-        background: #fdebe5;
-        color: #8f2b15;
-      }
-      .pill-s.done {
-        background: #eaf6ef;
-        color: #0e5a31;
-      }
-      .pill-s.open {
-        background: #fff4e0;
-        color: #78350f;
-      }
-      .pill-s.obs {
-        background: #eef1f0;
-        color: #4b5563;
-      }
-      .pill-s.sev-t {
-        background: #fdecec;
-        color: #991b1b;
-      }
-      .pill-s.sev-s {
-        background: #fff4e0;
-        color: #78350f;
-      }
-      .pill-s.sev-r {
-        background: #eef1f0;
-        color: #374151;
-      }
-      .pill-s.sev-o {
-        background: #efeafb;
-        color: #4b2a7b;
-      }
-      .qd-body {
-        padding: 2px 14px 14px 90px;
-        display: grid;
-        gap: 8px;
-        font-size: 14px;
-        line-height: 1.55;
-        color: var(--ink-soft);
-      }
-      .qd-body b {
-        color: var(--ink);
-        font-weight: 700;
-      }
-      .qd-body .retest {
-        background: #eaf6ef;
-        border-radius: 10px;
-        padding: 8px 12px;
-        color: #0e5a31;
-      }
-      .qd-body .bad {
-        color: #8f2b15;
-      }
-
-      .qd-sev {
-        margin-bottom: 14px;
-      }
-      .sev-bar {
-        display: flex;
-        height: 14px;
-        border-radius: 999px;
-        overflow: hidden;
-        gap: 2px;
-      }
-      .s-t {
-        background: #b91c1c;
-      }
-      .s-s {
-        background: #d97706;
-      }
-      .s-r {
-        background: #9ca3af;
-      }
-      .s-o {
-        background: #7c5bc0;
-      }
-      .sev-legend {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 14px;
-        margin-top: 8px;
-        font-size: 13px;
-        color: var(--ink-soft);
-      }
-      .sev-legend i {
-        display: inline-block;
-        width: 10px;
-        height: 10px;
-        border-radius: 3px;
-        margin-right: 6px;
-      }
-
-      .qd-units {
-        display: grid;
-        gap: 8px;
-      }
-      .qd-unit {
-        display: grid;
-        grid-template-columns: minmax(150px, 220px) 1fr 44px;
-        gap: 12px;
-        align-items: center;
-        font-size: 14px;
-      }
-      .qd-unit .lbl b {
-        display: block;
-      }
-      .qd-unit .lbl span {
-        font-size: 12px;
-        color: var(--ink-soft);
-      }
-      .qd-unit .track {
-        height: 12px;
-        background: var(--bg);
-        border-radius: 999px;
-        overflow: hidden;
-      }
-      .qd-unit .fill {
-        height: 100%;
-        background: #9cc9c2;
-        border-radius: 999px;
-      }
-      .qd-unit.hl .fill {
-        background: var(--accent);
-      }
-      .qd-unit .n {
-        font-weight: 700;
-        text-align: right;
-      }
-      .qd-note {
-        margin-top: 12px;
-        font-size: 13px;
-        color: var(--ink-soft);
-      }
-
-      @media (max-width: 900px) {
-        .qd-kpis {
-          grid-template-columns: repeat(3, 1fr);
-        }
-      }
-      @media (max-width: 600px) {
-        .qa-dash {
-          padding: 18px 14px;
-          border-radius: 22px;
-        }
-        .qd-tabs {
-          gap: 0;
-        }
-        .qd-tabs button {
-          padding: 10px 9px 12px;
-          font-size: 14px;
-        }
-        .qd-head {
-          flex-direction: column;
-          align-items: flex-start;
-        }
-        .qd-ring {
-          width: 104px;
-          height: 104px;
-        }
-        .qd-kpis {
-          grid-template-columns: 1fr 1fr;
-        }
-        .qd-kpis div:last-child {
-          grid-column: 1 / -1;
-        }
-        .qd-row summary {
-          grid-template-columns: 1fr auto;
-          gap: 6px 10px;
-          padding: 11px 12px;
-        }
-        .qd-row summary .qd-id {
-          grid-column: 1;
-        }
-        .qd-row summary .qd-name {
-          grid-column: 1 / -1;
-          grid-row: 2;
-        }
-        .qd-row summary .qd-tags {
-          grid-column: 2;
-          grid-row: 1;
-        }
-        .qd-row summary::after {
-          display: none;
-        }
-        .qd-body {
-          padding: 0 12px 12px;
-        }
-        .qd-unit {
-          grid-template-columns: 1fr 40px;
-        }
-        .qd-unit .track {
-          grid-column: 1 / -1;
-          grid-row: 2;
-        }
-      }
-
       @media (max-width: 900px) {
         .about.about-photo {
           grid-template-columns: 1fr;
@@ -3189,6 +2722,228 @@
           flex-basis: 140px;
         }
       }
+      /* ============ PORTOFOLIO QA ============ */
+      .pq-list {
+        display: grid;
+        gap: 28px;
+      }
+      .pq-item {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        padding: 28px;
+      }
+      .pq-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px 40px;
+      }
+      .pq-head h3 {
+        font-size: var(--fs-num-md);
+        letter-spacing: -0.035em;
+        line-height: 1.1;
+      }
+      .pq-head p {
+        max-width: 620px;
+        margin-top: 10px;
+        color: var(--ink-soft);
+        line-height: 1.55;
+      }
+      .pq-head .cs-btn {
+        flex: none;
+      }
+      .pq-head .cs-btn:hover {
+        box-shadow: 0 8px 20px rgba(29, 78, 216, 0.28);
+      }
+      .pq-item a:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 2px;
+      }
+      .pq-suites {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-top: 26px;
+      }
+      .pq-suite {
+        background: var(--bg);
+        border-radius: 20px;
+        padding: 20px;
+      }
+      .pq-suite-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .pq-suite h4 {
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+      .pq-suite small {
+        display: block;
+        margin-top: 3px;
+        font-size: var(--fs-label);
+        color: var(--ink-soft);
+      }
+      .pq-suite-top > b {
+        font-size: var(--fs-num-md);
+        letter-spacing: -0.04em;
+        line-height: 0.9;
+      }
+      .pq-suite p {
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+      }
+      /* satu kotak = satu test case, warnanya = jenis skenario */
+      .pq-tiles {
+        display: grid;
+        grid-template-columns: repeat(14, 1fr);
+        gap: 4px;
+        margin: 20px 0 16px;
+      }
+      .pq-tiles i {
+        aspect-ratio: 1;
+        border-radius: 28%;
+      }
+      .pq-item.in .pq-tiles i {
+        animation: pqPop 0.35s calc(var(--i) * 14ms) backwards
+          cubic-bezier(0.2, 0.7, 0.2, 1.3);
+      }
+      @keyframes pqPop {
+        from {
+          opacity: 0;
+          transform: scale(0.3);
+        }
+      }
+      .pq-p {
+        background: var(--accent-soft);
+      }
+      .pq-n {
+        background: var(--accent);
+      }
+      .pq-e {
+        background: var(--yellow);
+      }
+      .pq-legend {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 22px;
+        margin-top: 16px;
+        font-size: var(--fs-label);
+        color: var(--ink-soft);
+      }
+      .pq-legend span {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .pq-legend i {
+        width: 11px;
+        height: 11px;
+        border-radius: 3px;
+      }
+      .pq-bugs {
+        display: grid;
+        grid-template-columns: 1fr 1.7fr;
+        gap: 24px 48px;
+        align-items: center;
+        margin-top: 22px;
+        padding: 26px 28px;
+        border-radius: 20px;
+        background: var(--green);
+        color: var(--bg-2);
+      }
+      .pq-bugs h4 {
+        font-size: var(--fs-h3);
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+      .pq-bugs p {
+        margin-top: 8px;
+        font-size: 15px;
+        line-height: 1.55;
+        color: rgba(250, 251, 254, 0.74);
+      }
+      .pq-bugs ul {
+        list-style: none;
+      }
+      .pq-bugs li {
+        display: grid;
+        grid-template-columns: 78px 1fr;
+        gap: 14px;
+        align-items: baseline;
+        padding: 11px 0;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      .pq-bugs li + li {
+        border-top: 1px solid rgba(250, 251, 254, 0.14);
+      }
+      .pq-sev {
+        justify-self: start;
+        padding: 3px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        background: rgba(250, 251, 254, 0.14);
+      }
+      .pq-sev.critical {
+        background: var(--yellow);
+        color: var(--ink);
+      }
+      /* judul section tidak tertutup navbar saat menu diklik */
+      #portofolio-qa,
+      #project,
+      #pengalaman {
+        scroll-margin-top: 80px;
+      }
+      @media (max-width: 700px) {
+        .pq-suites {
+          grid-template-columns: 1fr;
+        }
+        #tentang {
+          scroll-margin-top: 40px;
+        }
+      }
+      /* laptop kecil: "Portofolio QA" di menu disingkat jadi "QA" supaya tetap satu baris */
+      @media (min-width: 901px) and (max-width: 1100px) {
+        .nav-links {
+          gap: 20px;
+        }
+        .nav-links .nav-long {
+          display: none;
+        }
+      }
+      @media (max-width: 900px) {
+        .pq-bugs {
+          grid-template-columns: 1fr;
+        }
+        .pq-head {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+      @media (max-width: 560px) {
+        .pq-item {
+          padding: 18px;
+          border-radius: 24px;
+        }
+        .pq-head .cs-btn {
+          width: 100%;
+          justify-content: center;
+        }
+        .pq-bugs {
+          padding: 22px 18px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pq-item.in .pq-tiles i {
+          animation: none;
+        }
+      }
     </style>
   </head>
   <body>
@@ -3205,8 +2960,10 @@
           /></span>
         </a>
         <nav class="nav-links">
-          <a href="#karya">Karya</a><a href="#tentang">Tentang</a
-          ><a href="#pengalaman">Pengalaman</a><a href="#proses">Cara uji</a
+          <a href="#tentang">Tentang</a
+          ><a href="#portofolio-qa"
+            ><span class="nav-long">Portofolio </span>QA</a
+          ><a href="#project">Project</a><a href="#pengalaman">Pengalaman</a
           ><a href="#kontak">Kontak</a>
         </nav>
         <div class="nav-right">
@@ -3225,8 +2982,8 @@
     </header>
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert>
       <nav class="menu-links">
-        <a href="#karya">Karya</a><a href="#tentang">Tentang</a
-        ><a href="#pengalaman">Pengalaman</a><a href="#proses">Cara uji</a
+        <a href="#tentang">Tentang</a><a href="#portofolio-qa">Portofolio QA</a
+        ><a href="#project">Project</a><a href="#pengalaman">Pengalaman</a
         ><a href="#kontak">Kontak</a>
       </nav>
       <div class="menu-foot">
@@ -3249,7 +3006,7 @@
               <span class="dot"></span> IT Quality Assurance
             </div>
             <h1>
-              <span class="line">Aku teliti, sampai</span>
+              <span class="line">Saya teliti, sampai</span>
               <span class="line">ke <em>kursormu</em> 🔍</span>
             </h1>
             <p class="typer" id="typer">
@@ -3264,17 +3021,8 @@
                 target="_blank"
                 >CV ATS</a
               >
-              <a
-                class="pill primary"
-                href="https://docs.google.com/spreadsheets/d/1AD4U9oRcUDU-4P4HV3WscTITaja_HOfQly6u8WVms0s/edit?usp=sharing"
-                >Portofolio QA</a
-              >
-              <a class="pill" href="#karya">Lihat karya</a>
-            </div>
-            <div class="trust">
-              <div><b>75</b>unit test lulus di Duitin</div>
-              <div><b>16</b>area diuji langsung di HP</div>
-              <div><b>3,73</b>IPK S1 Rekayasa Perangkat Lunak UPI</div>
+              <a class="pill primary" href="#portofolio-qa">Portofolio QA</a>
+              <a class="pill" href="#project">Lihat project</a>
             </div>
           </div>
 
@@ -3287,15 +3035,278 @@
         <div class="hint">↔ Gerakkan kursormu</div>
       </section>
 
-      <!-- ================= KARYA ================= -->
-      <section class="block" id="karya">
+      <!-- ================= TENTANG ================= -->
+      <section class="block" id="tentang">
         <div class="wrap">
           <div class="sec-head reveal">
-            <h2>Karya yang sudah <em>diuji</em></h2>
+            <h2>Tentang <em>saya</em></h2>
+          </div>
+          <div class="about about-photo">
+            <figure class="me reveal">
+              <img
+                src="assets/foto-nopal.webp"
+                alt="Foto Naufal Abdala Syawali berkacamata, memakai jas hitam dan dasi"
+              />
+              <figcaption>Bandung, Jawa Barat</figcaption>
+            </figure>
+            <div>
+              <p class="about-text reveal">
+                Saya <b>Naufal Abdala Syawali</b>, biasa dipanggil <b>Nopal</b>.
+                Lulusan S1 Rekayasa Perangkat Lunak UPI yang suka memastikan
+                sesuatu benar-benar berjalan dengan semestinya, dari mulai
+                debugging, menjaga konsistensi label dataset skripsi, sampai
+                menguji Duitin di HP sungguhan.
+              </p>
+              <div class="stats row3 reveal">
+                <div class="stat">
+                  <b>3,73</b><span>IPK S1 Rekayasa Perangkat Lunak</span>
+                </div>
+                <div class="stat">
+                  <b data-count="2">0</b
+                  ><span>kali magang Frontend Developer</span>
+                </div>
+                <div class="stat">
+                  <b data-count="7">0</b
+                  ><span>kepanitiaan kampus, 2 sebagai Steering Committee</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PORTOFOLIO QA =================
+           Menambah portofolio baru: salin satu blok <article class="pq-item reveal"> ... </article>
+           ke bawah blok terakhir di dalam .pq-list, lalu ganti isinya.
+           data-tc = satu huruf per test case: p = positif, n = negatif, e = edge case.
+           Bagian .pq-suites, .pq-legend, dan .pq-bugs boleh dihapus kalau tidak dipakai. -->
+      <section class="block" id="portofolio-qa" style="padding-top: 20px">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>Portofolio <em>QA</em></h2>
             <p>
-              Gantian, sekarang kamu yang lihatin. Satu aplikasi yang aku bangun
-              dan uji sendiri, satu dashboard penjualan, dan penelitian skripsi
-              di bidang computer vision.
+              Dokumen pengujian yang bisa kamu buka dan periksa sendiri, dari
+              skenario uji sampai laporan bug.
+            </p>
+          </div>
+          <div class="pq-list">
+            <article class="pq-item reveal">
+              <div class="pq-head">
+                <div>
+                  <h3>Menyusun 120 Test Case pada 3 Industri</h3>
+                  <p>
+                    Test suite manual untuk tiga situs publik. 77 di antaranya
+                    skenario negatif dan edge case, karena bug jarang muncul di
+                    alur yang mulus.
+                  </p>
+                </div>
+                <a
+                  class="cs-btn"
+                  href="https://docs.google.com/spreadsheets/d/1AD4U9oRcUDU-4P4HV3WscTITaja_HOfQly6u8WVms0s/edit?usp=sharing"
+                  target="_blank"
+                  rel="noopener"
+                  >Buka test suite <span class="arr ur">↗</span></a
+                >
+              </div>
+              <div class="pq-suites">
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>E-Commerce</h4>
+                      <small>SauceDemo</small>
+                    </div>
+                    <b>38</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="pnnnneeenepeppneppepppeeepnnnenepeppep"
+                    role="img"
+                    aria-label="38 test case: 14 positif, 10 negatif, 14 edge case"
+                  ></div>
+                  <p>Login, katalog, keranjang, sampai checkout.</p>
+                </div>
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>Banking &amp; Fintech</h4>
+                      <small>ParaBank</small>
+                    </div>
+                    <b>42</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="pnnnneepnnepepnpnppepnneeeeepnnnpnepnppnee"
+                    role="img"
+                    aria-label="42 test case: 13 positif, 16 negatif, 13 edge case"
+                  ></div>
+                  <p>Registrasi, rekening, transfer, sampai pinjaman.</p>
+                </div>
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>E-Learning</h4>
+                      <small>Open edX</small>
+                    </div>
+                    <b>40</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="pnepeppnepnpnnpppnnneepneppnepnepneppnee"
+                    role="img"
+                    aria-label="40 test case: 16 positif, 13 negatif, 11 edge case"
+                  ></div>
+                  <p>Pencarian, akun, kursus, sampai kuis.</p>
+                </div>
+              </div>
+              <div class="pq-legend">
+                <span><i class="pq-p"></i>43 positif</span
+                ><span><i class="pq-n"></i>39 negatif</span
+                ><span><i class="pq-e"></i>38 edge case</span>
+              </div>
+              <div class="pq-bugs">
+                <div>
+                  <h4>4 bug ditemukan di ParaBank</h4>
+                  <p>
+                    Dari 15 test case yang sudah dijalankan, 11 lulus dan 4
+                    gagal. 105 lainnya belum dieksekusi.
+                  </p>
+                </div>
+                <ul>
+                  <li>
+                    <span class="pq-sev critical">Critical</span>SQL Injection
+                    di form login menembus autentikasi
+                  </li>
+                  <li>
+                    <span class="pq-sev critical">Critical</span>Login tetap
+                    berhasil walau password salah
+                  </li>
+                  <li>
+                    <span class="pq-sev">Major</span>Registrasi menerima kode
+                    pos, telepon, dan SSN berisi huruf
+                  </li>
+                  <li>
+                    <span class="pq-sev">Minor</span>Pesan error teknis muncul
+                    saat membuka rekening setelah logout
+                  </li>
+                </ul>
+              </div>
+            </article>
+            <article class="pq-item reveal">
+              <div class="pq-head">
+                <div>
+                  <h3>Menguji Simulator Pembayaran Midtrans</h3>
+                  <p>
+                    Studi kasus payment gateway di lingkungan Sandbox: 42 test
+                    case dan 13 skenario uji API, lengkap dengan test plan, RTM,
+                    dan laporan bug.
+                  </p>
+                </div>
+                <!-- GANTI LINK: isi href di bawah dengan link spreadsheet Midtrans -->
+                <a
+                  class="cs-btn"
+                  href="https://docs.google.com/spreadsheets/d/19in-pV0wV4oBeRI9pEk88w6uDZm62Q2H/edit?usp=sharing&ouid=102503206654001287436&rtpof=true&sd=true"
+                  target="_blank"
+                  rel="noopener"
+                  >Buka test suite <span class="arr ur">↗</span></a
+                >
+              </div>
+              <div class="pq-suites">
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>QRIS &amp; E-Wallet</h4>
+                      <small>GoPay, ShopeePay</small>
+                    </div>
+                    <b>12</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="ppnnneeppnne"
+                    role="img"
+                    aria-label="12 test case: 4 positif, 5 negatif, 3 edge case"
+                  ></div>
+                  <p>Scan QR, deeplink, sampai pembayaran ulang.</p>
+                </div>
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>Virtual Account</h4>
+                      <small>10 bank, termasuk Mandiri Bill</small>
+                    </div>
+                    <b>15</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="ppppnnnnneeeppn"
+                    role="img"
+                    aria-label="15 test case: 6 positif, 6 negatif, 3 edge case"
+                  ></div>
+                  <p>Cek tagihan, validasi nomor, sampai klik ganda.</p>
+                </div>
+                <div class="pq-suite">
+                  <div class="pq-suite-top">
+                    <div>
+                      <h4>Expiry &amp; Lainnya</h4>
+                      <small>Gerai, Akulaku, navigasi, tampilan</small>
+                    </div>
+                    <b>15</b>
+                  </div>
+                  <div
+                    class="pq-tiles"
+                    data-tc="pppnnneepnnneee"
+                    role="img"
+                    aria-label="15 test case: 4 positif, 6 negatif, 5 edge case"
+                  ></div>
+                  <p>Masa berlaku, halaman error, sampai layar kecil.</p>
+                </div>
+              </div>
+              <div class="pq-legend">
+                <span><i class="pq-p"></i>14 positif</span
+                ><span><i class="pq-n"></i>17 negatif</span
+                ><span><i class="pq-e"></i>11 edge case</span>
+              </div>
+              <div class="pq-bugs">
+                <div>
+                  <h4>7 bug ditemukan di simulator</h4>
+                  <p>
+                    4 Medium dan 3 Low. Dari 22 test case yang sudah dijalankan,
+                    12 lulus dan 10 gagal. 20 lainnya belum dieksekusi karena
+                    butuh transaksi dari akun Sandbox.
+                  </p>
+                </div>
+                <ul>
+                  <li>
+                    <span class="pq-sev">Medium</span>Form Deeplink menampilkan
+                    error 500 saat URL kosong atau tidak valid
+                  </li>
+                  <li>
+                    <span class="pq-sev">Medium</span>Kode bank yang tidak
+                    didukung diterima tanpa validasi
+                  </li>
+                  <li>
+                    <span class="pq-sev">Medium</span>Halaman 404 mengirim
+                    status HTTP 200
+                  </li>
+                  <li>
+                    <span class="pq-sev">Medium</span>Dropdown di HP menunjuk
+                    menu yang salah di halaman QRIS
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECT ================= -->
+      <section class="block" id="project" style="padding-top: 20px">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>Project yang sudah <em>diuji</em></h2>
+            <p>
+              Gantian, sekarang kamu yang lihatin. Satu aplikasi yang saya
+              bangun dan uji sendiri, satu dashboard penjualan, dan penelitian
+              skripsi di bidang computer vision.
             </p>
           </div>
           <div class="work-grid">
@@ -3390,7 +3401,7 @@
               </div>
             </div>
 
-            <!-- Dashboard Penjualan KarirNex Perfume (Data Studio) -->
+            <!-- Dashboard Penjualan Toko Perfume (Data Studio) -->
             <div
               class="work-card rev reveal"
               data-say="Desember naik 35% dari November!"
@@ -3637,7 +3648,7 @@
                     </p>
                   </div>
                   <div>
-                    <b>Yang aku kerjakan</b>
+                    <b>Yang saya kerjakan</b>
                     <p>
                       Membersihkan data di Excel, menambah kolom turunan (net
                       revenue, status, segmen harga, promo gajian), lalu
@@ -3672,10 +3683,9 @@
                       <li>
                         <i>🏬</i
                         ><span
-                          ><b>Toko fisik masih juara:</b> Toko Karirnex
-                          sendirian menyumbang 34% revenue, dengan cancel rate
-                          terendah (1,7%) dibanding marketplace
-                          (5,1–5,5%).</span
+                          ><b>Toko fisik masih juara:</b> penjualan di toko
+                          menyumbang 34% revenue, dengan cancel rate terendah
+                          (1,7%) dibanding marketplace (5,1–5,5%).</span
                         >
                       </li>
                       <li>
@@ -3733,7 +3743,7 @@
             <!-- Skripsi YOLOv11 -->
             <div
               class="work-card reveal"
-              data-say="Labelnya aku cek satu per satu."
+              data-say="Labelnya saya cek satu per satu."
             >
               <div class="work-thumb">
                 <svg
@@ -3844,7 +3854,7 @@
                     </p>
                   </div>
                   <div>
-                    <b>Yang aku kerjakan</b>
+                    <b>Yang saya kerjakan</b>
                     <p>
                       Mengumpulkan foto sendiri dan menggabungkannya dengan
                       dataset publik, anotasi ulang bounding box secara
@@ -3946,46 +3956,6 @@
                   <b>Kunci PIN</b>PBKDF2, jeda setelah 5× salah
                 </figcaption>
               </figure>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= TENTANG ================= -->
-      <section class="block" id="tentang" style="padding-top: 20px">
-        <div class="wrap">
-          <div class="sec-head reveal">
-            <h2>Tentang <em>aku</em></h2>
-          </div>
-          <div class="about about-photo">
-            <figure class="me reveal">
-              <img
-                src="assets/foto-nopal.webp"
-                alt="Foto Naufal Abdala Syawali berkacamata, memakai jas hitam dan dasi"
-              />
-              <figcaption>Bandung, Jawa Barat</figcaption>
-            </figure>
-            <div>
-              <p class="about-text reveal">
-                Aku <b>Naufal Abdala Syawali</b>, biasa dipanggil <b>Nopal</b>.
-                Lulusan S1 Rekayasa Perangkat Lunak UPI yang suka memastikan
-                sesuatu benar-benar berjalan dengan semestinya, dari mulai
-                debugging, menjaga konsistensi label dataset skripsi, sampai
-                menguji Duitin di HP sungguhan.
-              </p>
-              <div class="stats row3 reveal">
-                <div class="stat">
-                  <b>3,73</b><span>IPK S1 Rekayasa Perangkat Lunak</span>
-                </div>
-                <div class="stat">
-                  <b data-count="2">0</b
-                  ><span>kali magang Frontend Developer</span>
-                </div>
-                <div class="stat">
-                  <b data-count="7">0</b
-                  ><span>kepanitiaan kampus, 2 sebagai Steering Committee</span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -4111,553 +4081,6 @@
                 <span>Python</span><span>Data Preprocessing</span
                 ><span>Roboflow</span><span>TypeScript</span><span>Angular</span
                 ><span>REST API</span><span>Figma</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= CARA UJI ================= -->
-      <section class="block" id="proses" style="padding-top: 20px">
-        <div class="wrap">
-          <div class="sec-head reveal">
-            <h2>Aku uji, <em>bukan cuma coba-coba.</em></h2>
-            <p>
-              Semua angka di bawah diambil dari rencana uji dan defect log
-              Duitin, 21 November 2026. Rincian tiap test case ada di dashboard
-              paling bawah.
-            </p>
-          </div>
-          <div class="learn">
-            <div class="learn-card reveal">
-              <span class="tagline">Duitin · regresi di HP</span>
-              <span class="big">13/16</span>
-              <svg
-                class="mini-chart"
-                viewBox="0 0 300 108"
-                role="img"
-                aria-label="16 area diuji di HP: 13 lulus di putaran pertama, 3 gagal (Laporan, Tema, Recents) lalu diperbaiki dan diuji ulang"
-              >
-                <g>
-                  <g>
-                    <rect
-                      x="14"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M21 30l5 5 9-10" class="ck" />
-                    <title>Onboarding · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="49"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M56 30l5 5 9-10" class="ck" />
-                    <title>Beranda · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="84"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M91 30l5 5 9-10" class="ck" />
-                    <title>Catat · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="119"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M126 30l5 5 9-10" class="ck" />
-                    <title>Ubah/hapus · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="154"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M161 30l5 5 9-10" class="ck" />
-                    <title>Riwayat · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="189"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M196 30l5 5 9-10" class="ck" />
-                    <title>Dompet · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="224"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M231 30l5 5 9-10" class="ck" />
-                    <title>Kategori · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="259"
-                      y="16"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M266 30l5 5 9-10" class="ck" />
-                    <title>Anggaran · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="14"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M21 66l5 5 9-10" class="ck" />
-                    <title>Notifikasi · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="49"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="fix"
-                    />
-                    <text x="63" y="71" text-anchor="middle" class="av-t">
-                      !
-                    </text>
-                    <title>
-                      Laporan · gagal tampilan (DEF-02) → diperbaiki
-                    </title>
-                  </g>
-                  <g>
-                    <rect
-                      x="84"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M91 66l5 5 9-10" class="ck" />
-                    <title>Hari awal bulan · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="119"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="fix"
-                    />
-                    <text x="133" y="71" text-anchor="middle" class="av-t">
-                      !
-                    </text>
-                    <title>Tema · gagal (DEF-01) → diperbaiki</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="154"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M161 66l5 5 9-10" class="ck" />
-                    <title>Kunci PIN · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="189"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="fix"
-                    />
-                    <text x="203" y="71" text-anchor="middle" class="av-t">
-                      !
-                    </text>
-                    <title>Recents · gagal privasi (DEF-03) → diperbaiki</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="224"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M231 66l5 5 9-10" class="ck" />
-                    <title>Ekspor &amp; cadangan · lulus</title>
-                  </g>
-                  <g>
-                    <rect
-                      x="259"
-                      y="52"
-                      width="28"
-                      height="28"
-                      rx="7"
-                      class="ok"
-                    />
-                    <path d="M266 66l5 5 9-10" class="ck" />
-                    <title>Log · tanpa crash</title>
-                  </g>
-                </g>
-                <text x="14" y="102" class="ax">
-                  <tspan class="ok">■</tspan>
-                  lulus
-                </text>
-                <text x="80" y="102" class="ax">
-                  <tspan class="fix">■</tspan>
-                  gagal → diperbaiki &amp; diuji ulang
-                </text>
-              </svg>
-              <p class="mc-cap">
-                Regresi menyeluruh dari instalasi baru · HP Tecno LJ7, Android
-                16
-              </p>
-              <h3>Diuji di HP sungguhan</h3>
-              <p>
-                16 area, 13 lulus di putaran pertama. Tiga yang gagal (Laporan,
-                Tema, dan layar Recents) diperbaiki lalu diuji ulang di HP yang
-                sama.
-              </p>
-            </div>
-            <div class="learn-card reveal">
-              <span class="tagline">Duitin · defect log</span>
-              <span class="big">14 temuan</span>
-              <svg
-                class="mini-chart"
-                viewBox="0 0 300 108"
-                role="img"
-                aria-label="14 temuan menurut tingkat: 1 Tinggi, 3 Sedang, 9 Rendah, 1 Observasi"
-              >
-                <line x1="10" y1="84" x2="290" y2="84" class="base" />
-                <rect
-                  x="30"
-                  y="76.7"
-                  width="44"
-                  height="7.3"
-                  rx="3"
-                  class="bar-hl"
-                >
-                  <title>
-                    Tinggi · 1 temuan (privasi: saldo terlihat di Recents) ·
-                    diperbaiki
-                  </title>
-                </rect>
-                <rect x="95" y="62" width="44" height="22" rx="3" class="bar">
-                  <title>Sedang · 3 temuan</title>
-                </rect>
-                <rect x="160" y="18" width="44" height="66" rx="3" class="bar">
-                  <title>Rendah · 9 temuan</title>
-                </rect>
-                <rect
-                  x="225"
-                  y="76.7"
-                  width="44"
-                  height="7.3"
-                  rx="3"
-                  class="bar"
-                >
-                  <title>Observasi · 1</title>
-                </rect>
-                <text x="52" y="70" text-anchor="middle" class="val-hl">1</text>
-                <text x="117" y="56" text-anchor="middle" class="val">3</text>
-                <text x="182" y="12" text-anchor="middle" class="val">9</text>
-                <text x="247" y="70" text-anchor="middle" class="val">1</text>
-                <text x="52" y="102" text-anchor="middle" class="ax">
-                  Tinggi
-                </text>
-                <text x="117" y="102" text-anchor="middle" class="ax">
-                  Sedang
-                </text>
-                <text x="182" y="102" text-anchor="middle" class="ax">
-                  Rendah
-                </text>
-                <text x="247" y="102" text-anchor="middle" class="ax">
-                  Observasi
-                </text>
-              </svg>
-              <p class="mc-cap">
-                Temuan per tingkat · 9 diperbaiki, 4 terbuka, 1 observasi
-              </p>
-              <h3>Setiap bug punya ID</h3>
-              <p>
-                Tiap temuan dicatat dengan langkah reproduksi, penyebab, dan
-                statusnya. Temuan Tinggi (saldo terlihat di layar Recents walau
-                kunci aktif) diprioritaskan dan sudah diperbaiki.
-              </p>
-            </div>
-            <div class="learn-card reveal">
-              <span class="tagline">Duitin · unit test</span>
-              <span class="big">75 ✓</span>
-              <svg
-                class="mini-chart"
-                viewBox="0 0 300 108"
-                role="img"
-                aria-label="75 unit test di 9 berkas; terbanyak 22 test kontras warna WCAG AA"
-              >
-                <line x1="10" y1="84" x2="290" y2="84" class="base" />
-                <rect
-                  x="16"
-                  y="18"
-                  width="22"
-                  height="66"
-                  rx="3"
-                  class="bar-hl"
-                >
-                  <title>Kontras warna (WCAG AA) · 22 test</title>
-                </rect>
-                <rect x="47" y="57" width="22" height="27" rx="3" class="bar">
-                  <title>Periode keuangan · 9 test</title>
-                </rect>
-                <rect x="78" y="60" width="22" height="24" rx="3" class="bar">
-                  <title>Kunci aplikasi · 8 test</title>
-                </rect>
-                <rect x="109" y="63" width="22" height="21" rx="3" class="bar">
-                  <title>Cadangan &amp; pulihkan · 7 test</title>
-                </rect>
-                <rect x="140" y="66" width="22" height="18" rx="3" class="bar">
-                  <title>Input nominal · 6 test</title>
-                </rect>
-                <rect x="171" y="66" width="22" height="18" rx="3" class="bar">
-                  <title>CSV · 6 test</title>
-                </rect>
-                <rect x="202" y="66" width="22" height="18" rx="3" class="bar">
-                  <title>Status anggaran · 6 test</title>
-                </rect>
-                <rect x="233" y="66" width="22" height="18" rx="3" class="bar">
-                  <title>Hash PIN · 6 test</title>
-                </rect>
-                <rect x="264" y="69" width="22" height="15" rx="3" class="bar">
-                  <title>Database · 5 test</title>
-                </rect>
-                <text x="44" y="14" class="val-hl">22 · kontras warna</text>
-                <text x="16" y="102" class="ax">
-                  9 berkas test · semua lulus (flutter test)
-                </text>
-              </svg>
-              <p class="mc-cap">Unit test per berkas · 21 Nov 2026</p>
-              <h3>Aksesibilitas ikut diuji</h3>
-              <p>
-                22 dari 75 test memastikan kontras warna memenuhi WCAG AA.
-                Sisanya menjaga PIN, cadangan data, periode keuangan, dan
-                anggaran.
-              </p>
-            </div>
-          </div>
-          <ol class="flow-steps reveal" aria-label="Alur pengujianku">
-            <li><span>1</span>Rencana uji</li>
-            <li><span>2</span>Jalankan di HP</li>
-            <li><span>3</span>Catat temuan</li>
-            <li><span>4</span>Perbaiki</li>
-            <li class="key"><span>5</span>Uji ulang</li>
-            <li><span>6</span>Rilis</li>
-          </ol>
-
-          <!-- ===== Dashboard hasil test case (data: TEST-CASE-DUITIN.md) ===== -->
-          <div
-            class="qa-dash reveal"
-            id="qaDash"
-            data-say="Buka rinciannya, ada langkah ujinya."
-          >
-            <div class="qd-head">
-              <div>
-                <span class="tagline">Dashboard hasil pengujian</span>
-                <h3>Duitin · regresi 21 Nov 2026</h3>
-                <p>
-                  Tecno LJ7 · Android 16 · black box dari instalasi baru,
-                  ditambah unit test otomatis.
-                </p>
-              </div>
-              <div
-                class="qd-ring"
-                role="img"
-                aria-label="16 dari 16 test case lulus setelah uji ulang; 13 lulus di putaran pertama"
-              >
-                <svg viewBox="0 0 120 120" aria-hidden="true">
-                  <circle cx="60" cy="60" r="48" class="r-bg" />
-                  <circle
-                    cx="60"
-                    cy="60"
-                    r="48"
-                    class="r-fix"
-                    stroke-dasharray="301.6 301.6"
-                    transform="rotate(-90 60 60)"
-                  />
-                  <circle
-                    cx="60"
-                    cy="60"
-                    r="48"
-                    class="r-ok"
-                    stroke-dasharray="245.0 301.6"
-                    transform="rotate(-90 60 60)"
-                  />
-                </svg>
-                <div>
-                  <b>100%</b><span>lulus setelah<br />uji ulang</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="qd-kpis">
-              <div><b>16</b><span>test case</span></div>
-              <div><b>13</b><span>lulus putaran 1 (81%)</span></div>
-              <div><b>3</b><span>gagal → diperbaiki → lulus</span></div>
-              <div><b>14</b><span>defect · 9 diperbaiki</span></div>
-              <div><b>75/75</b><span>unit test lulus</span></div>
-            </div>
-
-            <button
-              type="button"
-              class="qd-toggle"
-              id="qdToggle"
-              aria-expanded="false"
-              aria-controls="qdDetail"
-            >
-              <span>Lihat rincian: test case, defect &amp; unit test</span
-              ><i aria-hidden="true">▾</i>
-            </button>
-            <div class="qd-detail" id="qdDetail" hidden>
-              <div class="qd-tabs" role="tablist" aria-label="Isi dashboard">
-                <button
-                  role="tab"
-                  aria-selected="true"
-                  aria-controls="qdTc"
-                  id="tabTc"
-                >
-                  Test case <small>16</small>
-                </button>
-                <button
-                  role="tab"
-                  aria-selected="false"
-                  aria-controls="qdDef"
-                  id="tabDef"
-                  tabindex="-1"
-                >
-                  Defect <small>14</small>
-                </button>
-                <button
-                  role="tab"
-                  aria-selected="false"
-                  aria-controls="qdUnit"
-                  id="tabUnit"
-                  tabindex="-1"
-                >
-                  Unit test <small>75</small>
-                </button>
-              </div>
-
-              <!-- Panel: test case -->
-              <div
-                class="qd-panel"
-                id="qdTc"
-                role="tabpanel"
-                aria-labelledby="tabTc"
-              >
-                <div class="qd-filter" data-for="tc">
-                  <button class="on" data-f="all">
-                    Semua <small>16</small>
-                  </button>
-                  <button data-f="ok">Lulus <small>13</small></button>
-                  <button data-f="fix">
-                    Gagal → uji ulang <small>3</small>
-                  </button>
-                </div>
-                <div class="qd-list" id="tcList"></div>
-              </div>
-
-              <!-- Panel: defect -->
-              <div
-                class="qd-panel"
-                id="qdDef"
-                role="tabpanel"
-                aria-labelledby="tabDef"
-                hidden
-              >
-                <div class="qd-sev">
-                  <div
-                    class="sev-bar"
-                    role="img"
-                    aria-label="1 Tinggi, 3 Sedang, 9 Rendah, 1 Observasi"
-                  >
-                    <span class="s-t" style="flex: 1"></span
-                    ><span class="s-s" style="flex: 3"></span
-                    ><span class="s-r" style="flex: 9"></span
-                    ><span class="s-o" style="flex: 1"></span>
-                  </div>
-                  <div class="sev-legend">
-                    <span><i class="s-t"></i>Tinggi 1</span
-                    ><span><i class="s-s"></i>Sedang 3</span
-                    ><span><i class="s-r"></i>Rendah 9</span
-                    ><span><i class="s-o"></i>Observasi 1</span>
-                  </div>
-                </div>
-                <div class="qd-filter" data-for="def">
-                  <button class="on" data-f="all">
-                    Semua <small>14</small>
-                  </button>
-                  <button data-f="Diperbaiki">
-                    Diperbaiki <small>9</small>
-                  </button>
-                  <button data-f="Terbuka">Terbuka <small>4</small></button>
-                  <button data-f="Observasi">Observasi <small>1</small></button>
-                </div>
-                <div class="qd-list" id="defList"></div>
-              </div>
-
-              <!-- Panel: unit test -->
-              <div
-                class="qd-panel"
-                id="qdUnit"
-                role="tabpanel"
-                aria-labelledby="tabUnit"
-                hidden
-              >
-                <div class="qd-units" id="unitList"></div>
-                <p class="qd-note">
-                  Dijalankan dengan <code>flutter test</code>. Dijaga
-                  <i>pre-commit hook</i>: kode tidak bisa di-commit kalau ada
-                  test yang gagal.
-                </p>
               </div>
             </div>
           </div>
@@ -5395,6 +4818,13 @@
         );
         document.querySelectorAll(".kpis").forEach((k) => kpiIO.observe(k));
 
+        /* ---------- Portofolio QA: gambar satu kotak per test case dari data-tc ---------- */
+        document.querySelectorAll(".pq-tiles").forEach((el) => {
+          el.innerHTML = [...el.dataset.tc]
+            .map((t, i) => `<i class="pq-${t}" style="--i:${i}"></i>`)
+            .join("");
+        });
+
         /* ---------- Reveal + angka naik ---------- */
         const fmt = (n) => n.toLocaleString("id-ID");
         const io = new IntersectionObserver(
@@ -5418,376 +4848,6 @@
           { threshold: 0.15 },
         );
         document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
-      })();
-    </script>
-    <script>
-      /* Dashboard hasil test case Duitin. Sumber data: TEST-CASE-DUITIN.md (dari Duitin-Dokumentasi/04-qa-testing, 21 Nov 2026) */
-      (() => {
-        const TC = [
-          [
-            "TC-01",
-            "Onboarding",
-            "Splash, sambutan, dompet pertama + saldo awal, anggaran bulanan",
-            "Buka aplikasi dari instalasi baru → isi dompet pertama & saldo awal (coba ketik huruf) → isi anggaran bulanan.",
-            "Tiga langkah tampil berurutan; saldo hanya menerima angka; dompet & anggaran tersimpan.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-02",
-            "Beranda",
-            "Total saldo, ringkasan bulan, transaksi terakhir",
-            "Buka Beranda setelah ada transaksi; periksa total saldo, ringkasan, dan label waktu.",
-            'Total saldo = jumlah dompet aktif; ringkasan benar; label "Hari ini"/"Kemarin" benar.',
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-03",
-            "Catat transaksi",
-            "Pengeluaran, pemasukan, validasi input",
-            "Catat pengeluaran & pemasukan; simpan dengan nominal kosong dan tanpa kategori; ketik nominal melebihi batas.",
-            "Transaksi tersimpan; input kosong ditolak; nominal maks. Rp999.999.999.999.",
-            "Sesuai. Temuan kecil: tanggal masa depan bisa dipilih.",
-            "ok",
-            "DEF-05",
-          ],
-          [
-            "TC-04",
-            "Ubah & hapus",
-            "Ubah nominal, hapus, Urungkan",
-            "Ubah nominal → hapus dengan konfirmasi → tekan Urungkan dalam 5 detik.",
-            "Nominal berubah; transaksi terhapus; Urungkan mengembalikannya.",
-            "Sesuai. Temuan kecil: snackbar menutupi tombol Catat.",
-            "ok",
-            "DEF-06",
-          ],
-          [
-            "TC-05",
-            "Riwayat",
-            "Grup per hari, cari, filter, geser hapus",
-            "Cari dengan huruf besar/kecil serta karakter % dan _; filter jenis lalu reset; geser untuk hapus lalu batal.",
-            "Pencarian tidak peka huruf besar/kecil dan aman untuk % / _; filter & reset bekerja.",
-            "Sesuai. Temuan aksesibilitas TalkBack.",
-            "ok",
-            "DEF-10",
-          ],
-          [
-            "TC-06",
-            "Dompet",
-            "Tambah, arsip, aktifkan lagi",
-            "Tambah dompet dengan nama kosong lalu isi nama; arsipkan; aktifkan lagi.",
-            "Nama kosong ditolak; dompet arsip tidak dihitung di total saldo.",
-            "Sesuai. Temuan kecil: pesan error tidak hilang saat mengetik.",
-            "ok",
-            "DEF-07",
-          ],
-          [
-            "TC-07",
-            "Kategori",
-            "Ikon, warna, cegah nama ganda",
-            "Tambah kategori dengan ikon & warna; tambah lagi dengan nama yang sama.",
-            "Kategori tersimpan; nama ganda ditolak.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-08",
-            "Anggaran",
-            "Aman, waspada, terlampaui",
-            "Buat anggaran total & per kategori; catat pengeluaran sampai 80% lalu 100%.",
-            "Status aman → waspada (80–99%) → terlampaui (≥100%); titik muncul di tab Anggaran.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-09",
-            "Notifikasi",
-            "Peringatan anggaran & pengingat harian",
-            "Beri izin; lampaui anggaran; ketuk notifikasi; atur & matikan pengingat (cek dumpsys alarm).",
-            "Notifikasi muncul dan membuka tab Anggaran; pengingat terjadwal lalu dibatalkan.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-10",
-            "Laporan",
-            "Ringkasan, donat, tren 6 bulan",
-            "Buka Laporan dengan pemasukan Rp5.000.000 dan pengeluaran Rp35.000; pindah bulan.",
-            "Angka ringkasan berjarak dan terbaca jelas.",
-            'Angka menempel: "Rp 5.000.000Rp 35.000".',
-            "fix",
-            "DEF-02",
-            "Diberi jarak 12 px antar kolom. Uji ulang: tiga angka berjarak dan terbaca.",
-          ],
-          [
-            "TC-11",
-            "Hari awal bulan",
-            "Periode mengikuti tanggal gajian",
-            'Ubah "Hari awal bulan" ke tanggal 21.',
-            "Periode Beranda & Anggaran bergeser mulai tanggal 21.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-12",
-            "Tema",
-            "Pilihan tampilan terang",
-            'Pengaturan → Tema → pilih "Terang".',
-            "Tampilan berubah ke mode terang.",
-            'Label berubah "Terang", tampilan tetap gelap.',
-            "fix",
-            "DEF-01",
-            'Menu Tema dihapus karena menyesatkan (keputusan K-01). Uji ulang: Pengaturan berisi "Umum → Hari awal bulan".',
-          ],
-          [
-            "TC-13",
-            "Kunci PIN",
-            "PIN lemah, salah 5×, kunci otomatis",
-            "Buat PIN lemah; konfirmasi PIN berbeda; buka ulang app; salah PIN 5×; taruh app di latar > 30 detik.",
-            "PIN lemah ditolak; 5× salah → jeda 30 lalu 60 detik; PIN benar membuka; terkunci otomatis.",
-            "Sesuai.",
-            "ok",
-            "",
-          ],
-          [
-            "TC-14",
-            "Privasi Recents",
-            "Isi app saat kunci aktif",
-            "Aktifkan kunci, lalu buka layar Recents.",
-            "Saldo tidak terlihat di thumbnail Recents.",
-            "Saldo dan transaksi terlihat jelas di thumbnail.",
-            "fix",
-            "DEF-03",
-            "Isi app disembunyikan dari Recents saat kunci aktif (K-02). Uji ulang 4 kondisi: kunci mati, aktif, setelah tutup paksa, kunci dimatikan lagi.",
-          ],
-          [
-            "TC-15",
-            "Ekspor & cadangan",
-            "CSV, cadangan JSON, pulihkan",
-            "Ekspor CSV & cadangan JSON lalu periksa isinya; pulihkan dari cadangan.",
-            "Isi berkas benar; pulihkan mengganti semua data; pengaturan kunci tetap.",
-            "Sesuai. Temuan kecil: pemilih file & kunci otomatis.",
-            "ok",
-            "DEF-08, DEF-09",
-          ],
-          [
-            "TC-16",
-            "Stabilitas",
-            "Log selama pengujian",
-            "Pantau logcat proses aplikasi selama seluruh pengujian.",
-            "Tidak ada crash atau error Flutter.",
-            "Tidak ada crash.",
-            "ok",
-            "",
-          ],
-        ];
-        const DEF = [
-          [
-            "DEF-01",
-            "Pilihan tema tidak berpengaruh",
-            "Sedang",
-            "Diperbaiki",
-            "Menu Tema dihapus; diverifikasi di HP.",
-          ],
-          [
-            "DEF-02",
-            "Angka ringkasan Laporan saling menempel",
-            "Sedang",
-            "Diperbaiki",
-            "Jarak antar kolom ditambah; diverifikasi di HP.",
-          ],
-          [
-            "DEF-03",
-            "Saldo terlihat di layar Recents walau kunci aktif",
-            "Tinggi",
-            "Diperbaiki",
-            "Kebocoran privasi, diprioritaskan. Diuji ulang dalam 4 kondisi.",
-          ],
-          [
-            "DEF-04",
-            "Transfer antar dompet tidak bisa dibuat",
-            "Sedang",
-            "Terbuka",
-            "Tipe transfer ada di database, tapi belum ada form-nya. Rencana fitur berikutnya.",
-          ],
-          [
-            "DEF-05",
-            "Tanggal masa depan bisa dipilih",
-            "Rendah",
-            "Terbuka",
-            "Perlu keputusan produk: bisa jadi fitur untuk mencatat rencana pengeluaran.",
-          ],
-          [
-            "DEF-06",
-            'Snackbar "Urungkan" menutupi tombol Catat',
-            "Rendah",
-            "Terbuka",
-            "Tombol tidak bergeser saat snackbar muncul.",
-          ],
-          [
-            "DEF-07",
-            'Pesan "Nama wajib diisi" tidak hilang saat mengetik',
-            "Rendah",
-            "Diperbaiki",
-            "Validasi kini berjalan saat pengguna mengetik.",
-          ],
-          [
-            "DEF-08",
-            "Pemilih file pulihkan menampilkan semua jenis berkas",
-            "Rendah",
-            "Diperbaiki",
-            "Pemilih file kini hanya menampilkan JSON.",
-          ],
-          [
-            "DEF-09",
-            "Aplikasi terkunci saat kembali dari pemilih file > 30 detik",
-            "Rendah",
-            "Terbuka",
-            "Dampak kecil: setelah PIN dimasukkan, proses pulihkan tetap lanjut.",
-          ],
-          [
-            "DEF-10",
-            "Masalah aksesibilitas TalkBack",
-            "Rendah",
-            "Diperbaiki",
-            "Label tombol, pesan PIN dibacakan, kategori terpilih diberi bingkai.",
-          ],
-          [
-            "DEF-11",
-            "Gaya visual tidak seragam antar layar",
-            "Rendah",
-            "Diperbaiki",
-            "Diselesaikan lewat desain ulang semua layar.",
-          ],
-          [
-            "DEF-12",
-            'Nilai nol ditampilkan "+Rp 0 / -Rp 0"',
-            "Rendah",
-            "Diperbaiki",
-            "Nol kini tampil tanpa tanda.",
-          ],
-          [
-            "DEF-13",
-            "Peringatan verifikasi intent Flutter 3.50",
-            "Observasi",
-            "Observasi",
-            "Muncul karena app dibuka dari adb; dicek ulang saat build release.",
-          ],
-          [
-            "DEF-14",
-            "Import ganda di pin_setup_screen.dart",
-            "Rendah",
-            "Diperbaiki",
-            "Ditemukan lewat flutter analyze; kini bersih.",
-          ],
-        ];
-        const UNIT = [
-          ["Kontras warna (WCAG AA)", "design_tokens_test", 22, 1],
-          ["Periode keuangan", "period_test", 9],
-          ["Kunci aplikasi", "app_lock_test", 8],
-          ["Cadangan & pulihkan", "backup_test", 7],
-          ["Input nominal", "amount_input_test", 6],
-          ["Ekspor CSV", "csv_test", 6],
-          ["Status anggaran", "budget_status_test", 6],
-          ["Hash PIN (PBKDF2)", "pin_hasher_test", 6],
-          ["Database", "database_test", 5],
-        ];
-        const sevCls = {
-          Tinggi: "sev-t",
-          Sedang: "sev-s",
-          Rendah: "sev-r",
-          Observasi: "sev-o",
-        };
-        const stCls = { Diperbaiki: "done", Terbuka: "open", Observasi: "obs" };
-        const $ = (s) => document.querySelector(s);
-
-        $("#tcList").innerHTML = TC.map(
-          ([id, area, sub, steps, exp, act, st, def, retest]) => `
-    <details class="qd-row" data-f="${st}">
-      <summary><span class="qd-id">${id}</span><span class="qd-name"><b>${area}</b><span>${sub}</span></span>
-        <span class="qd-tags"><span class="pill-s ${st}">${st === "ok" ? "✓ Lulus" : "! Gagal → ✓ lulus"}</span>${def ? `<span class="pill-s obs">${def}</span>` : ""}</span></summary>
-      <div class="qd-body">
-        <div><b>Langkah:</b> ${steps}</div>
-        <div><b>Diharapkan:</b> ${exp}</div>
-        <div${st === "fix" ? ' class="bad"' : ""}><b>Hasil aktual:</b> ${act}</div>
-        ${retest ? `<div class="retest"><b>Perbaikan & uji ulang:</b> ${retest}</div>` : ""}
-      </div>
-    </details>`,
-        ).join("");
-
-        $("#defList").innerHTML = DEF.map(
-          ([id, t, sev, st, note]) => `
-    <details class="qd-row" data-f="${st}">
-      <summary><span class="qd-id">${id}</span><span class="qd-name"><b>${t}</b></span>
-        <span class="qd-tags"><span class="pill-s ${sevCls[sev]}">${sev}</span><span class="pill-s ${stCls[st]}">${st}</span></span></summary>
-      <div class="qd-body"><div>${note}</div></div>
-    </details>`,
-        ).join("");
-
-        $("#unitList").innerHTML = UNIT.map(
-          ([l, f, n, hl]) => `
-    <div class="qd-unit${hl ? " hl" : ""}"><div class="lbl"><b>${l}</b><span>${f}.dart</span></div>
-      <div class="track"><div class="fill" style="width:${((n / 22) * 100).toFixed(1)}%"></div></div><span class="n">${n} ✓</span></div>`,
-        ).join("");
-
-        // tombol dropdown rincian
-        const tg = $("#qdToggle"),
-          det = $("#qdDetail");
-        tg.addEventListener("click", () => {
-          const open = tg.getAttribute("aria-expanded") !== "true";
-          tg.setAttribute("aria-expanded", open);
-          det.hidden = !open;
-          tg.querySelector("span").textContent = open
-            ? "Tutup rincian"
-            : "Lihat rincian: test case, defect & unit test";
-        });
-
-        // filter chip
-        document.querySelectorAll(".qd-filter").forEach((bar) =>
-          bar.addEventListener("click", (e) => {
-            const b = e.target.closest("button");
-            if (!b) return;
-            bar
-              .querySelectorAll("button")
-              .forEach((x) => x.classList.toggle("on", x === b));
-            const list = bar.nextElementSibling,
-              f = b.dataset.f;
-            list.querySelectorAll(".qd-row").forEach((r) => {
-              r.hidden = f !== "all" && r.dataset.f !== f;
-            });
-          }),
-        );
-
-        // tab (dengan panah kiri/kanan sesuai pola ARIA tabs)
-        const tabs = [...document.querySelectorAll('.qd-tabs [role="tab"]')];
-        const select = (t) =>
-          tabs.forEach((x) => {
-            const on = x === t;
-            x.setAttribute("aria-selected", on);
-            x.tabIndex = on ? 0 : -1;
-            document.getElementById(x.getAttribute("aria-controls")).hidden =
-              !on;
-          });
-        tabs.forEach((t, i) => {
-          t.addEventListener("click", () => select(t));
-          t.addEventListener("keydown", (e) => {
-            if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-            const n =
-              tabs[
-                (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) %
-                  tabs.length
-              ];
-            select(n);
-            n.focus();
-          });
-        });
       })();
     </script>
   </body>

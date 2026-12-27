@@ -1,12 +1,25 @@
 # Naufal Abdala Syawali
 
-> Lulusan S1 Rekayasa Perangkat Lunak Universitas Pendidikan Indonesia (IPK 3,73), Bandung. Terbuka untuk peran Quality Assurance, Data Analyst, Data Annotator, Frontend Developer, dan Mobile Developer (Flutter).
+> Lulusan S1 Rekayasa Perangkat Lunak Universitas Pendidikan Indonesia (IPK 3,73), Bandung. Berfokus sebagai IT Quality Assurance; terbuka juga untuk peran Data Analyst, Data Annotator, Frontend Developer, dan Mobile Developer (Flutter).
 
 - [Email: naufalabdalasyawali354@gmail.com](mailto:naufalabdalasyawali354@gmail.com)
 - [LinkedIn](https://www.linkedin.com/in/naufalabdalasyawali/)
 - [Instagram](https://www.instagram.com/fale.e354/)
 
-## Karya
+## Portofolio QA
+
+### Menyusun 120 Test Case pada 3 Industri
+Test suite manual untuk tiga situs publik: SauceDemo (E-Commerce, 38), ParaBank (Banking & Fintech, 42), dan Open edX (E-Learning, 40).
+- [Buka test suite](https://docs.google.com/spreadsheets/d/1AD4U9oRcUDU-4P4HV3WscTITaja_HOfQly6u8WVms0s/edit?usp=sharing)
+- 43 skenario positif, 39 negatif, 38 edge case.
+- 15 test case sudah dijalankan di ParaBank: 11 lulus, 4 gagal; 105 belum dieksekusi. 4 bug tercatat (2 Critical, 1 Major, 1 Minor).
+
+### Menguji Simulator Pembayaran Midtrans
+Studi kasus payment gateway di lingkungan Sandbox: QRIS, e-wallet, Virtual Account, dan expiry. Berisi test plan, RTM, 42 test case, 13 skenario uji API, dan laporan bug.
+- 14 skenario positif, 17 negatif, 11 edge case.
+- 22 test case sudah dijalankan: 12 lulus, 10 gagal; 20 belum dieksekusi. 7 bug tercatat (4 Medium, 3 Low).
+
+## Project
 
 ### Duitin
 Aplikasi Android (Flutter) untuk mencatat keuangan pribadi tanpa internet dan tanpa akun.
@@ -14,7 +27,7 @@ Aplikasi Android (Flutter) untuk mencatat keuangan pribadi tanpa internet dan ta
 - 14 temuan tercatat di defect log (1 Tinggi, 3 Sedang, 9 Rendah, 1 Observasi); 9 diperbaiki, 4 terbuka, 1 observasi. Temuan Tinggi: saldo terlihat di layar Recents walau kunci aktif.
 - 75 unit test lulus di 9 berkas, 22 di antaranya menguji kontras warna WCAG AA.
 
-### Dashboard Penjualan KarirNex Perfume
+### Dashboard Penjualan Toko Perfume
 Dashboard Google Data Studio 3 halaman dari dataset simulasi 10.000 transaksi parfum (2025).
 - [Lihat dashboard](https://datastudio.google.com/reporting/8466356f-1b61-4964-9249-3ec2042da52a)
 - Net revenue Rp8,32 M; 4.870 pelanggan unik. Desember tertinggi (+35% dari November); toko fisik menyumbang 34% revenue dengan cancel rate terendah (1,7%); promo gajian menurunkan AOV 16%.
